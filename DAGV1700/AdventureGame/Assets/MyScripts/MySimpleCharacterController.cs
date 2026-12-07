@@ -22,9 +22,6 @@ public class MySimpleCharacterController : MonoBehaviour
     private Transform thisTransform;
     private int jumpCount = 0;
     private int maxJumps = 2;
-
-    public Camera MainCamera;
-    public Camera FocusCamera;
     //add a roll to the character controller
    
     
@@ -36,9 +33,6 @@ public class MySimpleCharacterController : MonoBehaviour
     {
         controller = GetComponent<CharacterController>();
         thisTransform = transform;
-
-        MainCamera.enabled = true;
-        FocusCamera.enabled = false;
     }
 
     /// <summary>
@@ -51,11 +45,11 @@ public class MySimpleCharacterController : MonoBehaviour
         ApplyGravity();
         KeepCharacterOnXAxis();
 
-        if (Input.GetKeyDown(KeyCode.C))
-        {
-            MainCamera.enabled = !MainCamera.enabled;
-            FocusCamera.enabled = !FocusCamera.enabled;
-        }
+        // if (Input.GetKeyDown(KeyCode.C))
+        // {
+        //     MainCamera.enabled = !MainCamera.enabled;
+        //     FocusCamera.enabled = !FocusCamera.enabled;
+        // }
     }
 
     /// <summary>
